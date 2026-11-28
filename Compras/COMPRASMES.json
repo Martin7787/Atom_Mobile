@@ -2,6 +2,17 @@
 {
   "fechacab": "27/11/2026",
   "serie": "COT",
+  "numero": "NP320445",
+  "nombre": "NADIA PARIONA",
+  "moneda": "USD",
+  "totguia": "40",
+  "tipc": "3.43",
+  "hora": "11:10",
+  "docu": "USER: MARTIN"
+},
+{
+  "fechacab": "27/11/2026",
+  "serie": "COT",
   "numero": "GP000314",
   "nombre": "GLORIA PALOMINO",
   "moneda": "PEN",
