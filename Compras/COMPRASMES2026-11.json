@@ -1,5 +1,16 @@
 [
 {
+  "fechacab": "29/11/2026",
+  "serie": "FAC",
+  "numero": "F002-00005744",
+  "nombre": "GALESS EXPRESS S.A.C.",
+  "moneda": "PEN",
+  "totguia": "2450",
+  "tipc": "3.43",
+  "hora": "12:15",
+  "docu": ""
+},
+{
   "fechacab": "28/11/2026",
   "serie": "COT",
   "numero": "COT01-0003598",
