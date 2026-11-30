@@ -9536,4 +9536,21 @@
   "bloquear": "",
   "user": "EDITH"
 },
+{
+  "fechacab": "30/11/2026",
+  "fecha": "Nov. 30",
+  "serie": "T001",
+  "numero": "00024959",
+  "nombre": "LIBRERIA PROYECTOS E.I.R.L.",
+  "moneda": "PEN",
+  "totguia": "5200",
+  "acuenta": "5200",
+  "saldo": "0.0000",
+  "tipc": "3.43",
+  "estado": "CONTADO",
+  "hora": "11:42",
+  "docu": "USER: LIZETH",
+  "bloquear": "",
+  "user": "LIZETH"
+},
 ]
