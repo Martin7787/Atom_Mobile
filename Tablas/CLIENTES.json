@@ -86307,6 +86307,19 @@
   "bloquear": "false"
 },
 {
+  "nombre": "JUAN OCHOA",
+  "ruc": "42733120",
+  "direccion": "LIMA",
+  "tipo": "0",
+  "fecha": "30/11/2026",
+  "telefono": "",
+  "email": "",
+  "trato": "",
+  "obs": "",
+  "via": "",
+  "bloquear": "false"
+},
+{
   "nombre": "CASILDA FLORES",
   "ruc": "42738660",
   "direccion": "LIMA",
