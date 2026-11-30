@@ -73084,6 +73084,28 @@
   "bloquear": "false"
 },
 {
+  "codart": "V00609",
+  "descripcion": "VENTILADOR ORBITAL NEGRO 18\" (CAJA X  2 UND)",
+  "fecha": "30/11/2026",
+  "stock": "STOCK = 0 CAJ  0 UNI  0 UNI",
+  "cant": "0",
+  "preciosol": "275",
+  "precio": "80.17",
+  "preciount": "0.0000",
+  "costosol": "0.0000",
+  "costodol": "0.0000",
+  "undmy": "2",
+  "undmn": "1",
+  "leymy": "UND",
+  "leymn": "UND",
+  "linea": "VENTILADOR",
+  "cdesc": "0",
+  "pdesc": "0",
+  "vneg": "False",
+  "via": "",
+  "bloquear": "false"
+},
+{
   "codart": "V-169-2",
   "descripcion": "VASOS (CAJA X  20 SET)",
   "fecha": "17/01/2024",
