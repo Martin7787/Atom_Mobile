@@ -1,6 +1,19 @@
 [
 {
   "serie": "T001",
+  "numero": "00000342",
+  "nombre": "MARIBEL ANGELES ",
+  "moneda": "PEN",
+  "totguia": "10.42",
+  "tipc": "3.43",
+  "fecha": "30/11/2026",
+  "hora": "16:42",
+  "docu": "T001-00024977",
+  "via": "USER: SOFI",
+  "bloquear": ""
+},
+{
+  "serie": "T001",
   "numero": "00000341",
   "nombre": "HUANCA CCALLE JUANA MARISOL",
   "moneda": "PEN",
@@ -373,19 +386,6 @@
   "fecha": "05/08/2026",
   "hora": "17:51",
   "docu": "T001-00022871",
-  "via": "USER: SOFI",
-  "bloquear": ""
-},
-{
-  "serie": "T001",
-  "numero": "00000312",
-  "nombre": "GABRIELA ALESSIA ABANTO SILVA",
-  "moneda": "PEN",
-  "totguia": "210",
-  "tipc": "3.43",
-  "fecha": "01/08/2026",
-  "hora": "19:00",
-  "docu": "T001-00023115",
   "via": "USER: SOFI",
   "bloquear": ""
 },
