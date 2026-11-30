@@ -112,6 +112,17 @@
 {
   "fechacab": "27/11/2026",
   "serie": "FAC",
+  "numero": "F032-00061671",
+  "nombre": "UNION YCHICAWA S.A",
+  "moneda": "PEN",
+  "totguia": "0.0000",
+  "tipc": "3.43",
+  "hora": "13:11",
+  "docu": ""
+},
+{
+  "fechacab": "27/11/2026",
+  "serie": "FAC",
   "numero": "F032-00061670",
   "nombre": "UNION YCHICAWA S.A",
   "moneda": "USD",
