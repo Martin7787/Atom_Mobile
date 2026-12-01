@@ -2,6 +2,17 @@
 {
   "fechacab": "30/11/2026",
   "serie": "COT",
+  "numero": "MOQ000755",
+  "nombre": "MOQUEQUE",
+  "moneda": "PEN",
+  "totguia": "2688",
+  "tipc": "3.43",
+  "hora": "11:17",
+  "docu": "USER: MARTIN"
+},
+{
+  "fechacab": "30/11/2026",
+  "serie": "COT",
   "numero": "047763",
   "nombre": "BLOPAK",
   "moneda": "PEN",
@@ -1306,28 +1317,6 @@
   "totguia": "256",
   "tipc": "3.43",
   "hora": "10:34",
-  "docu": "USER: MARTIN"
-},
-{
-  "fechacab": "31/10/2026",
-  "serie": "COT",
-  "numero": "RT004115",
-  "nombre": "ROBERT TURPO",
-  "moneda": "PEN",
-  "totguia": "160",
-  "tipc": "3.43",
-  "hora": "10:16",
-  "docu": "USER: MARTIN"
-},
-{
-  "fechacab": "31/10/2026",
-  "serie": "COT",
-  "numero": "CX000007",
-  "nombre": "CORPORACION GCC S.A.C",
-  "moneda": "PEN",
-  "totguia": "175",
-  "tipc": "3.43",
-  "hora": "10:54",
   "docu": "USER: MARTIN"
 },
 ]
