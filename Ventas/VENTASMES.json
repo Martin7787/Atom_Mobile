@@ -10182,4 +10182,21 @@
   "bloquear": "",
   "user": "LIZETH"
 },
+{
+  "fechacab": "02/12/2026",
+  "fecha": "Dic. 2",
+  "serie": "T001",
+  "numero": "00025010",
+  "nombre": "COMERCIAL NUEVO MILLENIUM SCRLTDA",
+  "moneda": "PEN",
+  "totguia": "2000",
+  "acuenta": "2000",
+  "saldo": "0.0000",
+  "tipc": "3.43",
+  "estado": "CONTADO",
+  "hora": "10:41",
+  "docu": "USER: LIZETH",
+  "bloquear": "",
+  "user": "LIZETH"
+},
 ]
