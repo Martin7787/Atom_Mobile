@@ -2,6 +2,17 @@
 {
   "fechacab": "01/12/2026",
   "serie": "COT",
+  "numero": "P011226",
+  "nombre": "PAUCAR",
+  "moneda": "PEN",
+  "totguia": "87",
+  "tipc": "3.43",
+  "hora": "10:48",
+  "docu": ""
+},
+{
+  "fechacab": "01/12/2026",
+  "serie": "COT",
   "numero": "GP000364",
   "nombre": "GLORIA PALOMINO",
   "moneda": "PEN",
