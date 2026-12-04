@@ -22,6 +22,17 @@
   "docu": "USER: DANTE"
 },
 {
+  "fechacab": "03/12/2026",
+  "serie": "COT",
+  "numero": "GP000391",
+  "nombre": "GLORIA PALOMINO",
+  "moneda": "PEN",
+  "totguia": "360",
+  "tipc": "3.43",
+  "hora": "11:09",
+  "docu": "USER: MARTIN"
+},
+{
   "fechacab": "02/12/2026",
   "serie": "COT",
   "numero": "RJ01435",
