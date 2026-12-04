@@ -33,6 +33,17 @@
   "docu": ""
 },
 {
+  "fechacab": "03/12/2026",
+  "serie": "COT",
+  "numero": "AGC001-055112",
+  "nombre": "AGC",
+  "moneda": "PEN",
+  "totguia": "120",
+  "tipc": "3.43",
+  "hora": "11:12",
+  "docu": ""
+},
+{
   "fechacab": "02/12/2026",
   "serie": "COT",
   "numero": "RJ01435",
