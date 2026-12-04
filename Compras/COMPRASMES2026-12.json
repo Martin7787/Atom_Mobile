@@ -1,5 +1,16 @@
 [
 {
+  "fechacab": "04/12/2026",
+  "serie": "COT",
+  "numero": "RT004453",
+  "nombre": "CLIENTES VARIOS",
+  "moneda": "",
+  "totguia": "",
+  "tipc": "",
+  "hora": "11:07",
+  "docu": "USER: "
+},
+{
   "fechacab": "03/12/2026",
   "serie": "COT",
   "numero": "MOQ000757",

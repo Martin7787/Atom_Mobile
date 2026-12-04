@@ -761,6 +761,17 @@
 {
   "fechacab": "14/11/2026",
   "serie": "COT",
+  "numero": "RJ01301",
+  "nombre": "ROSA JARRO",
+  "moneda": "PEN",
+  "totguia": "1320",
+  "tipc": "3.43",
+  "hora": "11:07",
+  "docu": ""
+},
+{
+  "fechacab": "14/11/2026",
+  "serie": "COT",
   "numero": "GP000178",
   "nombre": "GLORIA PALOMINO",
   "moneda": "PEN",
