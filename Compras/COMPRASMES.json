@@ -1,5 +1,16 @@
 [
 {
+  "fechacab": "03/12/2026",
+  "serie": "COT",
+  "numero": "HM2612010295",
+  "nombre": "HOUSEMART PERU SAC",
+  "moneda": "PEN",
+  "totguia": "10418",
+  "tipc": "3.43",
+  "hora": "18:46",
+  "docu": "USER: DANTE"
+},
+{
   "fechacab": "02/12/2026",
   "serie": "COT",
   "numero": "RJ01435",
@@ -52,6 +63,17 @@
   "totguia": "440",
   "tipc": "3.43",
   "hora": "11:18",
+  "docu": "USER: MARTIN"
+},
+{
+  "fechacab": "30/11/2026",
+  "serie": "COT",
+  "numero": "MOQ000756",
+  "nombre": "MOQUEQUE",
+  "moneda": "PEN",
+  "totguia": "606",
+  "tipc": "3.43",
+  "hora": "11:04",
   "docu": "USER: MARTIN"
 },
 {
