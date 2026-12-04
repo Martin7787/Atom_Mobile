@@ -2,6 +2,17 @@
 {
   "fechacab": "03/12/2026",
   "serie": "COT",
+  "numero": "MOQ000757",
+  "nombre": "MOQUEQUE",
+  "moneda": "PEN",
+  "totguia": "562.4",
+  "tipc": "3.43",
+  "hora": "11:06",
+  "docu": ""
+},
+{
+  "fechacab": "03/12/2026",
+  "serie": "COT",
   "numero": "HM2612010295",
   "nombre": "HOUSEMART PERU SAC",
   "moneda": "PEN",
