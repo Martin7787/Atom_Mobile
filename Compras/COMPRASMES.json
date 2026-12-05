@@ -1,5 +1,16 @@
 [
 {
+  "fechacab": "04/12/2026",
+  "serie": "COT",
+  "numero": "MOQ000758",
+  "nombre": "MOQUEQUE",
+  "moneda": "PEN",
+  "totguia": "468",
+  "tipc": "3.43",
+  "hora": "10:58",
+  "docu": "USER: MARTIN"
+},
+{
   "fechacab": "03/12/2026",
   "serie": "COT",
   "numero": "MOQ000757",
@@ -31,6 +42,17 @@
   "tipc": "3.43",
   "hora": "11:09",
   "docu": "USER: MARTIN"
+},
+{
+  "fechacab": "03/12/2026",
+  "serie": "COT",
+  "numero": "DIA26003497",
+  "nombre": "INVERSIONES DIAMANTE PERU S.A.C.",
+  "moneda": "USD",
+  "totguia": "1186.05",
+  "tipc": "3.48",
+  "hora": "18:17",
+  "docu": "USER: DANTE"
 },
 {
   "fechacab": "03/12/2026",
@@ -1427,61 +1449,6 @@
   "totguia": "86",
   "tipc": "3.43",
   "hora": "10:19",
-  "docu": "USER: MARTIN"
-},
-{
-  "fechacab": "04/11/2026",
-  "serie": "COT",
-  "numero": "RJ01239",
-  "nombre": "ROSA JARRO",
-  "moneda": "PEN",
-  "totguia": "165",
-  "tipc": "3.43",
-  "hora": "10:25",
-  "docu": "USER: MARTIN"
-},
-{
-  "fechacab": "04/11/2026",
-  "serie": "COT",
-  "numero": "MOQ000740",
-  "nombre": "MOQUEQUE",
-  "moneda": "PEN",
-  "totguia": "150",
-  "tipc": "3.43",
-  "hora": "10:25",
-  "docu": "USER: MARTIN"
-},
-{
-  "fechacab": "04/11/2026",
-  "serie": "COT",
-  "numero": "MOQ000739",
-  "nombre": "MOQUEQUE",
-  "moneda": "PEN",
-  "totguia": "160",
-  "tipc": "3.43",
-  "hora": "10:26",
-  "docu": "USER: MARTIN"
-},
-{
-  "fechacab": "04/11/2026",
-  "serie": "COT",
-  "numero": "GE13966",
-  "nombre": "GOLDEN ELECTRONIC S.A.C.",
-  "moneda": "USD",
-  "totguia": "120",
-  "tipc": "3.43",
-  "hora": "10:17",
-  "docu": "USER: MARTIN"
-},
-{
-  "fechacab": "04/11/2026",
-  "serie": "COT",
-  "numero": "GE13957",
-  "nombre": "GOLDEN ELECTRONIC S.A.C.",
-  "moneda": "USD",
-  "totguia": "98",
-  "tipc": "3.43",
-  "hora": "17:35",
   "docu": "USER: MARTIN"
 },
 ]
