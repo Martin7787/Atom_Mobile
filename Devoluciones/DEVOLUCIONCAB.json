@@ -1,6 +1,19 @@
 [
 {
   "serie": "T001",
+  "numero": "00000343",
+  "nombre": "JESUS CASTAÑEDA",
+  "moneda": "PEN",
+  "totguia": "12.57",
+  "tipc": "3.43",
+  "fecha": "05/12/2026",
+  "hora": "11:01",
+  "docu": "T001-00025091",
+  "via": "USER: SOFI",
+  "bloquear": ""
+},
+{
+  "serie": "T001",
   "numero": "00000342",
   "nombre": "MARIBEL ANGELES ",
   "moneda": "PEN",
@@ -373,19 +386,6 @@
   "fecha": "20/08/2026",
   "hora": "13:39",
   "docu": "T001-00023192",
-  "via": "USER: SOFI",
-  "bloquear": ""
-},
-{
-  "serie": "T001",
-  "numero": "00000313",
-  "nombre": "ROSALES AQUINO HECTOR JUAN",
-  "moneda": "PEN",
-  "totguia": "110",
-  "tipc": "3.43",
-  "fecha": "05/08/2026",
-  "hora": "17:51",
-  "docu": "T001-00022871",
   "via": "USER: SOFI",
   "bloquear": ""
 },
