@@ -1,5 +1,16 @@
 [
 {
+  "fechacab": "05/12/2026",
+  "serie": "COT",
+  "numero": "005743",
+  "nombre": "VALESKA",
+  "moneda": "PEN",
+  "totguia": "10000",
+  "tipc": "3.43",
+  "hora": "19:18",
+  "docu": ""
+},
+{
   "fechacab": "04/12/2026",
   "serie": "COT",
   "numero": "RJ01452",

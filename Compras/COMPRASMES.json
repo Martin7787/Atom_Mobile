@@ -1,5 +1,16 @@
 [
 {
+  "fechacab": "05/12/2026",
+  "serie": "COT",
+  "numero": "005743",
+  "nombre": "VALESKA",
+  "moneda": "PEN",
+  "totguia": "10000",
+  "tipc": "3.43",
+  "hora": "19:18",
+  "docu": "USER: DANTE"
+},
+{
   "fechacab": "04/12/2026",
   "serie": "COT",
   "numero": "RJ01452",
@@ -1438,50 +1449,6 @@
   "totguia": "60",
   "tipc": "3.43",
   "hora": "17:35",
-  "docu": "USER: MARTIN"
-},
-{
-  "fechacab": "06/11/2026",
-  "serie": "COT",
-  "numero": "YH0003405",
-  "nombre": "YOHON MEZA",
-  "moneda": "PEN",
-  "totguia": "600",
-  "tipc": "3.43",
-  "hora": "11:49",
-  "docu": "USER: MARTIN"
-},
-{
-  "fechacab": "05/11/2026",
-  "serie": "COT",
-  "numero": "GP000103",
-  "nombre": "GLORIA PALOMINO",
-  "moneda": "PEN",
-  "totguia": "90",
-  "tipc": "3.43",
-  "hora": "11:50",
-  "docu": "USER: MARTIN"
-},
-{
-  "fechacab": "05/11/2026",
-  "serie": "COT",
-  "numero": "GP000101",
-  "nombre": "GLORIA PALOMINO",
-  "moneda": "PEN",
-  "totguia": "70",
-  "tipc": "3.43",
-  "hora": "11:50",
-  "docu": "USER: MARTIN"
-},
-{
-  "fechacab": "05/11/2026",
-  "serie": "FAC",
-  "numero": "F002-0021643",
-  "nombre": "GOLDEN ELECTRONIC S.A.C.",
-  "moneda": "USD",
-  "totguia": "86",
-  "tipc": "3.43",
-  "hora": "10:19",
   "docu": "USER: MARTIN"
 },
 ]
