@@ -13,6 +13,17 @@
 {
   "fechacab": "05/12/2026",
   "serie": "COT",
+  "numero": "GP000418",
+  "nombre": "GLORIA PALOMINO",
+  "moneda": "PEN",
+  "totguia": "180",
+  "tipc": "3.43",
+  "hora": "11:16",
+  "docu": "USER: MARTIN"
+},
+{
+  "fechacab": "05/12/2026",
+  "serie": "COT",
   "numero": "005743",
   "nombre": "VALESKA",
   "moneda": "PEN",
