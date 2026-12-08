@@ -66,6 +66,17 @@
   "docu": "USER: MARTIN"
 },
 {
+  "fechacab": "04/12/2026",
+  "serie": "COT",
+  "numero": "GP000410",
+  "nombre": "GLORIA PALOMINO",
+  "moneda": "PEN",
+  "totguia": "90",
+  "tipc": "3.43",
+  "hora": "11:16",
+  "docu": "USER: MARTIN"
+},
+{
   "fechacab": "03/12/2026",
   "serie": "COT",
   "numero": "MOQ000757",
