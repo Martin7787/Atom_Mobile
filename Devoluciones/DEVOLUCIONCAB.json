@@ -1,6 +1,19 @@
 [
 {
   "serie": "T001",
+  "numero": "00000344",
+  "nombre": "PAULINO CALLAÑAUPA ",
+  "moneda": "PEN",
+  "totguia": "148",
+  "tipc": "3.43",
+  "fecha": "09/12/2026",
+  "hora": "13:56",
+  "docu": "T001-00025178",
+  "via": "USER: SOFI",
+  "bloquear": ""
+},
+{
+  "serie": "T001",
   "numero": "00000343",
   "nombre": "JESUS CASTAÑEDA",
   "moneda": "PEN",
@@ -374,19 +387,6 @@
   "hora": "14:45",
   "docu": "T001-00023408",
   "via": "USER: EDITH",
-  "bloquear": ""
-},
-{
-  "serie": "T001",
-  "numero": "00000314",
-  "nombre": "ROQUE SAYAN BENJAMIN ARMANDO",
-  "moneda": "PEN",
-  "totguia": "85",
-  "tipc": "3.43",
-  "fecha": "20/08/2026",
-  "hora": "13:39",
-  "docu": "T001-00023192",
-  "via": "USER: SOFI",
   "bloquear": ""
 },
 ]
