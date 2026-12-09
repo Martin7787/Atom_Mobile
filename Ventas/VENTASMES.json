@@ -11117,4 +11117,21 @@
   "bloquear": "",
   "user": "EDITH"
 },
+{
+  "fechacab": "09/12/2026",
+  "fecha": "Dic. 9",
+  "serie": "T001",
+  "numero": "00025165",
+  "nombre": "CONSULTING GROUP ALVAREZ PERU E.I.R.L.",
+  "moneda": "PEN",
+  "totguia": "387",
+  "acuenta": "387",
+  "saldo": "0.0000",
+  "tipc": "3.43",
+  "estado": "CONTADO",
+  "hora": "09:45",
+  "docu": "USER: LIZETH",
+  "bloquear": "",
+  "user": "LIZETH"
+},
 ]
