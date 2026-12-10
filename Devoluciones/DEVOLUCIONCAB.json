@@ -1,6 +1,19 @@
 [
 {
   "serie": "T001",
+  "numero": "00000345",
+  "nombre": "ANNE MELISSA PASACA CHAFLOC",
+  "moneda": "PEN",
+  "totguia": "290",
+  "tipc": "3.43",
+  "fecha": "10/12/2026",
+  "hora": "13:22",
+  "docu": "T001-00025207",
+  "via": "USER: SOFI",
+  "bloquear": ""
+},
+{
+  "serie": "T001",
   "numero": "00000344",
   "nombre": "PAULINO CALLAÑAUPA ",
   "moneda": "PEN",
@@ -373,19 +386,6 @@
   "fecha": "28/08/2026",
   "hora": "16:08",
   "docu": "T001-00023478",
-  "via": "USER: EDITH",
-  "bloquear": ""
-},
-{
-  "serie": "T001",
-  "numero": "00000315",
-  "nombre": "MARGARITA REYES REQUE",
-  "moneda": "PEN",
-  "totguia": "155",
-  "tipc": "3.43",
-  "fecha": "22/08/2026",
-  "hora": "14:45",
-  "docu": "T001-00023408",
   "via": "USER: EDITH",
   "bloquear": ""
 },
