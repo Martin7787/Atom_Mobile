@@ -2,6 +2,17 @@
 {
   "fechacab": "09/12/2026",
   "serie": "COT",
+  "numero": "GP000466",
+  "nombre": "GLORIA PALOMINO",
+  "moneda": "PEN",
+  "totguia": "180",
+  "tipc": "3.43",
+  "hora": "15:37",
+  "docu": "USER: MARTIN"
+},
+{
+  "fechacab": "09/12/2026",
+  "serie": "COT",
   "numero": "GP000459",
   "nombre": "GLORIA PALOMINO",
   "moneda": "PEN",
