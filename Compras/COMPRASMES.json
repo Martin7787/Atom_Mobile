@@ -2,6 +2,17 @@
 {
   "fechacab": "09/12/2026",
   "serie": "COT",
+  "numero": "NP320856",
+  "nombre": "NADIA PARIONA",
+  "moneda": "USD",
+  "totguia": "40",
+  "tipc": "3.43",
+  "hora": "15:39",
+  "docu": "USER: MARTIN"
+},
+{
+  "fechacab": "09/12/2026",
+  "serie": "COT",
   "numero": "MOQ000761",
   "nombre": "MOQUEQUE",
   "moneda": "PEN",
