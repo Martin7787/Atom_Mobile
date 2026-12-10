@@ -1,6 +1,19 @@
 [
 {
   "serie": "T001",
+  "numero": "00000346",
+  "nombre": "CLIENTES VARIOS",
+  "moneda": "PEN",
+  "totguia": "10",
+  "tipc": "3.43",
+  "fecha": "10/12/2026",
+  "hora": "17:28",
+  "docu": "T001-00025226",
+  "via": "USER: EDITH",
+  "bloquear": ""
+},
+{
+  "serie": "T001",
   "numero": "00000345",
   "nombre": "ANNE MELISSA PASACA CHAFLOC",
   "moneda": "PEN",
@@ -374,19 +387,6 @@
   "hora": "12:58",
   "docu": "T001-00023335",
   "via": "USER: SOFI",
-  "bloquear": ""
-},
-{
-  "serie": "T001",
-  "numero": "00000316",
-  "nombre": "POZO INGA KONNY PALIZZA",
-  "moneda": "PEN",
-  "totguia": "155",
-  "tipc": "3.43",
-  "fecha": "28/08/2026",
-  "hora": "16:08",
-  "docu": "T001-00023478",
-  "via": "USER: EDITH",
   "bloquear": ""
 },
 ]
