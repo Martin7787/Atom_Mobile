@@ -2,9 +2,9 @@
 {
   "numero": "T001-00025198",
   "fecha": "09/12/2026",
-  "ruc": "00000000",
-  "nombre": "CLIENTES VARIOS",
-  "direccion": "LIMA",
+  "ruc": "20606944005",
+  "nombre": "CASA & OFERTAS EIRL",
+  "direccion": "MZ. E LT. 9 URB. LAS VIRREYNAS LIMA - LIMA - LURIN",
   "moneda": "0",
   "totguia": "12842",
   "acuenta": "12842",
@@ -30,7 +30,7 @@
   "cantimp": "10 CAJ",
   "vacio1": "",
   "vacio2": "",
-  "auto": "SOFI",
+  "auto": "-",
   "preal": "108",
   "punidad": "0.0000"
 },
@@ -52,7 +52,7 @@
   "cantimp": "9 CAJ",
   "vacio1": "",
   "vacio2": "",
-  "auto": "SOFI",
+  "auto": "-",
   "preal": "108",
   "punidad": "0.0000"
 },
@@ -74,7 +74,7 @@
   "cantimp": "10 CAJ",
   "vacio1": "",
   "vacio2": "",
-  "auto": "SOFI",
+  "auto": "-",
   "preal": "160",
   "punidad": "0.0000"
 },
@@ -96,7 +96,7 @@
   "cantimp": "4 CAJ",
   "vacio1": "",
   "vacio2": "",
-  "auto": "SOFI",
+  "auto": "-",
   "preal": "117",
   "punidad": "0.0000"
 },
@@ -118,7 +118,7 @@
   "cantimp": "4 CAJ",
   "vacio1": "",
   "vacio2": "",
-  "auto": "SOFI",
+  "auto": "-",
   "preal": "126",
   "punidad": "0.0000"
 },
@@ -140,7 +140,7 @@
   "cantimp": "2 CAJ",
   "vacio1": "",
   "vacio2": "",
-  "auto": "SOFI",
+  "auto": "-",
   "preal": "130",
   "punidad": "0.0000"
 },
@@ -162,7 +162,7 @@
   "cantimp": "25 CAJ",
   "vacio1": "",
   "vacio2": "",
-  "auto": "SOFI",
+  "auto": "-",
   "preal": "55",
   "punidad": "0.0000"
 },
@@ -206,7 +206,7 @@
   "cantimp": "25 CAJ",
   "vacio1": "",
   "vacio2": "",
-  "auto": "SOFI",
+  "auto": "-",
   "preal": "53",
   "punidad": "0.0000"
 },
@@ -250,7 +250,7 @@
   "cantimp": "4 CAJ",
   "vacio1": "",
   "vacio2": "",
-  "auto": "SOFI",
+  "auto": "-",
   "preal": "110",
   "punidad": "0.0000"
 },
@@ -272,7 +272,7 @@
   "cantimp": "12 CAJ",
   "vacio1": "",
   "vacio2": "",
-  "auto": "SOFI",
+  "auto": "-",
   "preal": "66",
   "punidad": "0.0000"
 },
