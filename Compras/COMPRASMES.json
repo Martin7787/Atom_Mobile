@@ -2,6 +2,17 @@
 {
   "fechacab": "09/12/2026",
   "serie": "COT",
+  "numero": "RJ01521",
+  "nombre": "ROSA JARRO",
+  "moneda": "PEN",
+  "totguia": "170",
+  "tipc": "3.43",
+  "hora": "11:41",
+  "docu": "USER: MARTIN"
+},
+{
+  "fechacab": "09/12/2026",
+  "serie": "COT",
   "numero": "NP320856",
   "nombre": "NADIA PARIONA",
   "moneda": "USD",
@@ -1482,72 +1493,6 @@
   "totguia": "65",
   "tipc": "3.43",
   "hora": "11:25",
-  "docu": "USER: MARTIN"
-},
-{
-  "fechacab": "10/11/2026",
-  "serie": "COT",
-  "numero": "RT004205",
-  "nombre": "ROBERT TURPO",
-  "moneda": "PEN",
-  "totguia": "320",
-  "tipc": "3.43",
-  "hora": "10:51",
-  "docu": "USER: MARTIN"
-},
-{
-  "fechacab": "10/11/2026",
-  "serie": "COT",
-  "numero": "RJ01268",
-  "nombre": "ROSA JARRO",
-  "moneda": "PEN",
-  "totguia": "575",
-  "tipc": "3.43",
-  "hora": "11:22",
-  "docu": "USER: MARTIN"
-},
-{
-  "fechacab": "10/11/2026",
-  "serie": "COT",
-  "numero": "RJ01267",
-  "nombre": "ROSA JARRO",
-  "moneda": "PEN",
-  "totguia": "360",
-  "tipc": "3.43",
-  "hora": "11:23",
-  "docu": "USER: MARTIN"
-},
-{
-  "fechacab": "10/11/2026",
-  "serie": "COT",
-  "numero": "RJ01265",
-  "nombre": "ROSA JARRO",
-  "moneda": "PEN",
-  "totguia": "160",
-  "tipc": "3.43",
-  "hora": "11:17",
-  "docu": "USER: MARTIN"
-},
-{
-  "fechacab": "10/11/2026",
-  "serie": "COT",
-  "numero": "RJ01264",
-  "nombre": "ROSA JARRO",
-  "moneda": "PEN",
-  "totguia": "240",
-  "tipc": "3.43",
-  "hora": "11:23",
-  "docu": "USER: MARTIN"
-},
-{
-  "fechacab": "10/11/2026",
-  "serie": "COT",
-  "numero": "MOQ000742",
-  "nombre": "MOQUEQUE",
-  "moneda": "PEN",
-  "totguia": "332",
-  "tipc": "3.43",
-  "hora": "10:50",
   "docu": "USER: MARTIN"
 },
 ]
