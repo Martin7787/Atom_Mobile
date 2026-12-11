@@ -134,6 +134,17 @@
 {
   "fechacab": "07/12/2026",
   "serie": "COT",
+  "numero": "RJ01479",
+  "nombre": "ROSA JARRO",
+  "moneda": "PEN",
+  "totguia": "185",
+  "tipc": "3.43",
+  "hora": "13:18",
+  "docu": ""
+},
+{
+  "fechacab": "07/12/2026",
+  "serie": "COT",
   "numero": "MOQ000759",
   "nombre": "MOQUEQUE",
   "moneda": "PEN",
