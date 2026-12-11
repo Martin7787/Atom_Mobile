@@ -1,5 +1,16 @@
 [
 {
+  "fechacab": "11/12/2026",
+  "serie": "COT",
+  "numero": "FT000251",
+  "nombre": "FORTUNATO MALLQUI NIETO",
+  "moneda": "PEN",
+  "totguia": "1100",
+  "tipc": "3.43",
+  "hora": "13:17",
+  "docu": ""
+},
+{
   "fechacab": "10/12/2026",
   "serie": "COT",
   "numero": "MOQ000762",
