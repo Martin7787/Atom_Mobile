@@ -13,6 +13,17 @@
 {
   "fechacab": "09/12/2026",
   "serie": "COT",
+  "numero": "RT004559",
+  "nombre": "ROBERT TURPO",
+  "moneda": "PEN",
+  "totguia": "160",
+  "tipc": "3.43",
+  "hora": "11:45",
+  "docu": "USER: MARTIN"
+},
+{
+  "fechacab": "09/12/2026",
+  "serie": "COT",
   "numero": "RJ01521",
   "nombre": "ROSA JARRO",
   "moneda": "PEN",
