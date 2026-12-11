@@ -13,6 +13,17 @@
 {
   "fechacab": "09/12/2026",
   "serie": "COT",
+  "numero": "RJ01517",
+  "nombre": "ROSA JARRO",
+  "moneda": "PEN",
+  "totguia": "155",
+  "tipc": "3.43",
+  "hora": "11:42",
+  "docu": ""
+},
+{
+  "fechacab": "09/12/2026",
+  "serie": "COT",
   "numero": "NP320856",
   "nombre": "NADIA PARIONA",
   "moneda": "USD",
