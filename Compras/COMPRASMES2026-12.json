@@ -1,5 +1,16 @@
 [
 {
+  "fechacab": "12/12/2026",
+  "serie": "COT",
+  "numero": "GP00484",
+  "nombre": "CLIENTES VARIOS",
+  "moneda": "",
+  "totguia": "",
+  "tipc": "",
+  "hora": "12:24",
+  "docu": "USER: "
+},
+{
   "fechacab": "11/12/2026",
   "serie": "COT",
   "numero": "RT004584",
