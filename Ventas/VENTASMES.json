@@ -11593,4 +11593,21 @@
   "bloquear": "",
   "user": "LIZETH"
 },
+{
+  "fechacab": "12/12/2026",
+  "fecha": "Dic. 12",
+  "serie": "T001",
+  "numero": "00025274",
+  "nombre": "CLIENTES VARIOS",
+  "moneda": "PEN",
+  "totguia": "70",
+  "acuenta": "70",
+  "saldo": "0.0000",
+  "tipc": "3.43",
+  "estado": "CONTADO",
+  "hora": "11:15",
+  "docu": "USER: EDITH",
+  "bloquear": "",
+  "user": "EDITH"
+},
 ]
