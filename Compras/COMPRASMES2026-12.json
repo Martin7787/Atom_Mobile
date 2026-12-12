@@ -2,6 +2,17 @@
 {
   "fechacab": "11/12/2026",
   "serie": "COT",
+  "numero": "RJ01546",
+  "nombre": "ROSA JARRO",
+  "moneda": "PEN",
+  "totguia": "90",
+  "tipc": "3.43",
+  "hora": "12:20",
+  "docu": ""
+},
+{
+  "fechacab": "11/12/2026",
+  "serie": "COT",
   "numero": "FT000251",
   "nombre": "FORTUNATO MALLQUI NIETO",
   "moneda": "PEN",
