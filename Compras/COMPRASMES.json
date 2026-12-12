@@ -1528,48 +1528,4 @@
   "hora": "13:15",
   "docu": "USER: MARTIN"
 },
-{
-  "fechacab": "11/11/2026",
-  "serie": "COT",
-  "numero": "RJ01271",
-  "nombre": "ROSA JARRO",
-  "moneda": "PEN",
-  "totguia": "240",
-  "tipc": "3.43",
-  "hora": "11:19",
-  "docu": "USER: MARTIN"
-},
-{
-  "fechacab": "11/11/2026",
-  "serie": "COT",
-  "numero": "RJ00679",
-  "nombre": "ROSA JARRO",
-  "moneda": "PEN",
-  "totguia": "2890",
-  "tipc": "3.43",
-  "hora": "12:26",
-  "docu": "USER: MARTIN"
-},
-{
-  "fechacab": "11/11/2026",
-  "serie": "COT",
-  "numero": "CG005937",
-  "nombre": "CENTER GLASS E.I.R.L",
-  "moneda": "PEN",
-  "totguia": "90",
-  "tipc": "3.43",
-  "hora": "11:25",
-  "docu": "USER: MARTIN"
-},
-{
-  "fechacab": "11/11/2026",
-  "serie": "COT",
-  "numero": "AGC001-05444",
-  "nombre": "AGC",
-  "moneda": "PEN",
-  "totguia": "65",
-  "tipc": "3.43",
-  "hora": "11:25",
-  "docu": "USER: MARTIN"
-},
 ]
