@@ -1,6 +1,19 @@
 [
 {
   "serie": "T001",
+  "numero": "00000347",
+  "nombre": "BLANCA YAZURY LEZAMETA GOMEZ",
+  "moneda": "PEN",
+  "totguia": "375",
+  "tipc": "3.43",
+  "fecha": "14/12/2026",
+  "hora": "15:22",
+  "docu": "T001-00024595",
+  "via": "USER: SOFI",
+  "bloquear": ""
+},
+{
+  "serie": "T001",
   "numero": "00000346",
   "nombre": "CLIENTES VARIOS",
   "moneda": "PEN",
@@ -374,19 +387,6 @@
   "hora": "16:49",
   "docu": "T001-00023707",
   "via": "USER: EDITH",
-  "bloquear": ""
-},
-{
-  "serie": "T001",
-  "numero": "00000317",
-  "nombre": "COMERCIAL AMBER",
-  "moneda": "PEN",
-  "totguia": "330",
-  "tipc": "3.43",
-  "fecha": "12/09/2026",
-  "hora": "12:58",
-  "docu": "T001-00023335",
-  "via": "USER: SOFI",
   "bloquear": ""
 },
 ]
