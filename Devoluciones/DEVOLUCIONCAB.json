@@ -1,6 +1,19 @@
 [
 {
   "serie": "T001",
+  "numero": "00000348",
+  "nombre": "PALOMINO LIMACHE MERCEDES ANGELICA",
+  "moneda": "PEN",
+  "totguia": "166",
+  "tipc": "3.43",
+  "fecha": "14/12/2026",
+  "hora": "16:34",
+  "docu": "T001-00025304",
+  "via": "USER: EDITH",
+  "bloquear": ""
+},
+{
+  "serie": "T001",
   "numero": "00000347",
   "nombre": "BLANCA YAZURY LEZAMETA GOMEZ",
   "moneda": "PEN",
@@ -374,19 +387,6 @@
   "hora": "18:09",
   "docu": "T001-00023720",
   "via": "USER: SOFI",
-  "bloquear": ""
-},
-{
-  "serie": "T001",
-  "numero": "00000318",
-  "nombre": "MANUELA BALDERA SANTISTEBAN ",
-  "moneda": "PEN",
-  "totguia": "21.67",
-  "tipc": "3.43",
-  "fecha": "16/09/2026",
-  "hora": "16:49",
-  "docu": "T001-00023707",
-  "via": "USER: EDITH",
   "bloquear": ""
 },
 ]
