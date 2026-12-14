@@ -189,6 +189,17 @@
 {
   "fechacab": "08/12/2026",
   "serie": "COT",
+  "numero": "NVLU-0005450",
+  "nombre": "FINEZZA DAZA COMPANY S.A.C.",
+  "moneda": "USD",
+  "totguia": "300",
+  "tipc": "3.472",
+  "hora": "20:54",
+  "docu": ""
+},
+{
+  "fechacab": "08/12/2026",
+  "serie": "COT",
   "numero": "MOQ000760",
   "nombre": "MOQUEQUE",
   "moneda": "PEN",
