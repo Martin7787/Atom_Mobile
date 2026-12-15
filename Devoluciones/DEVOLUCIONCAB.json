@@ -1,6 +1,19 @@
 [
 {
   "serie": "T001",
+  "numero": "00000349",
+  "nombre": "CLIENTES VARIOS",
+  "moneda": "PEN",
+  "totguia": "158.44",
+  "tipc": "3.43",
+  "fecha": "15/12/2026",
+  "hora": "16:07",
+  "docu": "T001-00025322",
+  "via": "USER: SOFI",
+  "bloquear": ""
+},
+{
+  "serie": "T001",
   "numero": "00000348",
   "nombre": "PALOMINO LIMACHE MERCEDES ANGELICA",
   "moneda": "PEN",
@@ -373,19 +386,6 @@
   "fecha": "25/09/2026",
   "hora": "16:11",
   "docu": "T001-00023815",
-  "via": "USER: SOFI",
-  "bloquear": ""
-},
-{
-  "serie": "T001",
-  "numero": "00000319",
-  "nombre": "CLIENTES VARIOS",
-  "moneda": "PEN",
-  "totguia": "155",
-  "tipc": "3.43",
-  "fecha": "17/09/2026",
-  "hora": "18:09",
-  "docu": "T001-00023720",
   "via": "USER: SOFI",
   "bloquear": ""
 },
