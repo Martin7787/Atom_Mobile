@@ -11372,4 +11372,21 @@
   "bloquear": "",
   "user": "LIZETH"
 },
+{
+  "fechacab": "15/12/2026",
+  "fecha": "Dic. 15",
+  "serie": "T001",
+  "numero": "00025333",
+  "nombre": "WILDER RONALD MONGE VALVERDE",
+  "moneda": "PEN",
+  "totguia": "56",
+  "acuenta": "56",
+  "saldo": "0.0000",
+  "tipc": "3.43",
+  "estado": "CONTADO",
+  "hora": "10:11",
+  "docu": "USER: EDITH",
+  "bloquear": "",
+  "user": "EDITH"
+},
 ]
