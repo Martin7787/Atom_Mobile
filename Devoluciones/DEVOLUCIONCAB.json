@@ -1,6 +1,19 @@
 [
 {
   "serie": "T001",
+  "numero": "00000350",
+  "nombre": "EVA REBECA HUARHUA ALVAREZ",
+  "moneda": "PEN",
+  "totguia": "145",
+  "tipc": "3.43",
+  "fecha": "16/12/2026",
+  "hora": "10:50",
+  "docu": "T001-00025158",
+  "via": "USER: SOFI",
+  "bloquear": ""
+},
+{
+  "serie": "T001",
   "numero": "00000349",
   "nombre": "CLIENTES VARIOS",
   "moneda": "PEN",
@@ -373,19 +386,6 @@
   "fecha": "25/09/2026",
   "hora": "18:23",
   "docu": "T001-00023186",
-  "via": "USER: SOFI",
-  "bloquear": ""
-},
-{
-  "serie": "T001",
-  "numero": "00000320",
-  "nombre": "WENDY BLANCA SILVA MENA",
-  "moneda": "PEN",
-  "totguia": "384",
-  "tipc": "3.43",
-  "fecha": "25/09/2026",
-  "hora": "16:11",
-  "docu": "T001-00023815",
   "via": "USER: SOFI",
   "bloquear": ""
 },

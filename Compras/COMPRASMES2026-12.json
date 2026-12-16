@@ -1,5 +1,148 @@
 [
 {
+  "fechacab": "15/12/2026",
+  "serie": "COT",
+  "numero": "RJ00775",
+  "nombre": "ROSA JARRO",
+  "moneda": "PEN",
+  "totguia": "810",
+  "tipc": "3.43",
+  "hora": "12:04",
+  "docu": ""
+},
+{
+  "fechacab": "15/12/2026",
+  "serie": "COT",
+  "numero": "MOQ000765",
+  "nombre": "MOQUEQUE",
+  "moneda": "PEN",
+  "totguia": "190",
+  "tipc": "3.43",
+  "hora": "10:53",
+  "docu": ""
+},
+{
+  "fechacab": "15/12/2026",
+  "serie": "COT",
+  "numero": "GP000553",
+  "nombre": "GLORIA PALOMINO",
+  "moneda": "PEN",
+  "totguia": "70",
+  "tipc": "3.43",
+  "hora": "10:57",
+  "docu": ""
+},
+{
+  "fechacab": "15/12/2026",
+  "serie": "COT",
+  "numero": "GP000544",
+  "nombre": "GLORIA PALOMINO",
+  "moneda": "PEN",
+  "totguia": "120",
+  "tipc": "3.43",
+  "hora": "10:58",
+  "docu": ""
+},
+{
+  "fechacab": "15/12/2026",
+  "serie": "COT",
+  "numero": "DIA26003548",
+  "nombre": "INVERSIONES DIAMANTE PERU S.A.C.",
+  "moneda": "USD",
+  "totguia": "640",
+  "tipc": "3.478",
+  "hora": "21:06",
+  "docu": ""
+},
+{
+  "fechacab": "14/12/2026",
+  "serie": "COT",
+  "numero": "RT0004607",
+  "nombre": "ROBERT TURPO",
+  "moneda": "PEN",
+  "totguia": "126",
+  "tipc": "3.43",
+  "hora": "11:00",
+  "docu": ""
+},
+{
+  "fechacab": "14/12/2026",
+  "serie": "COT",
+  "numero": "MOQ000764",
+  "nombre": "MOQUEQUE",
+  "moneda": "PEN",
+  "totguia": "228",
+  "tipc": "3.43",
+  "hora": "10:55",
+  "docu": ""
+},
+{
+  "fechacab": "14/12/2026",
+  "serie": "COT",
+  "numero": "GP000533",
+  "nombre": "GLORIA PALOMINO",
+  "moneda": "PEN",
+  "totguia": "90",
+  "tipc": "3.43",
+  "hora": "10:59",
+  "docu": ""
+},
+{
+  "fechacab": "14/12/2026",
+  "serie": "COT",
+  "numero": "CP034375",
+  "nombre": "CASA PORCELANA",
+  "moneda": "PEN",
+  "totguia": "108",
+  "tipc": "3.43",
+  "hora": "11:01",
+  "docu": ""
+},
+{
+  "fechacab": "12/12/2026",
+  "serie": "COT",
+  "numero": "RJ01562",
+  "nombre": "ROSA JARRO",
+  "moneda": "PEN",
+  "totguia": "90",
+  "tipc": "3.43",
+  "hora": "10:50",
+  "docu": ""
+},
+{
+  "fechacab": "12/12/2026",
+  "serie": "COT",
+  "numero": "RJ01559",
+  "nombre": "ROSA JARRO",
+  "moneda": "PEN",
+  "totguia": "215",
+  "tipc": "3.43",
+  "hora": "10:50",
+  "docu": ""
+},
+{
+  "fechacab": "12/12/2026",
+  "serie": "COT",
+  "numero": "RJ01555",
+  "nombre": "ROSA JARRO",
+  "moneda": "PEN",
+  "totguia": "550",
+  "tipc": "3.43",
+  "hora": "10:52",
+  "docu": ""
+},
+{
+  "fechacab": "12/12/2026",
+  "serie": "COT",
+  "numero": "MOQ000763",
+  "nombre": "MOQUEQUE",
+  "moneda": "PEN",
+  "totguia": "160",
+  "tipc": "3.43",
+  "hora": "10:57",
+  "docu": ""
+},
+{
   "fechacab": "12/12/2026",
   "serie": "COT",
   "numero": "GP00484",
@@ -8,6 +151,17 @@
   "totguia": "90",
   "tipc": "3.43",
   "hora": "12:24",
+  "docu": ""
+},
+{
+  "fechacab": "12/12/2026",
+  "serie": "COT",
+  "numero": "GP000518",
+  "nombre": "GLORIA PALOMINO",
+  "moneda": "PEN",
+  "totguia": "270",
+  "tipc": "3.43",
+  "hora": "10:58",
   "docu": ""
 },
 {
@@ -85,6 +239,17 @@
   "totguia": "970",
   "tipc": "3.43",
   "hora": "11:44",
+  "docu": ""
+},
+{
+  "fechacab": "10/12/2026",
+  "serie": "COT",
+  "numero": "DIA26003528",
+  "nombre": "INVERSIONES DIAMANTE PERU S.A.C.",
+  "moneda": "USD",
+  "totguia": "740",
+  "tipc": "3.48",
+  "hora": "18:09",
   "docu": ""
 },
 {
