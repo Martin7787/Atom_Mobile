@@ -27192,6 +27192,28 @@
   "bloquear": "false"
 },
 {
+  "codart": "DX0008",
+  "descripcion": "BOLO 8 BLACO LISO (CAJA X  30 UND)",
+  "fecha": "17/12/2026",
+  "stock": "STOCK = 0 CAJ  0 UNI  0 UNI",
+  "cant": "0",
+  "preciosol": "90",
+  "precio": "26.24",
+  "preciount": "0.0000",
+  "costosol": "0.0000",
+  "costodol": "0.0000",
+  "undmy": "30",
+  "undmn": "1",
+  "leymy": "UND",
+  "leymn": "UND",
+  "linea": "LOZAS",
+  "cdesc": "0",
+  "pdesc": "0",
+  "vneg": "False",
+  "via": "",
+  "bloquear": "false"
+},
+{
   "codart": "DX0035",
   "descripcion": "SOPERO 6 BLANCO (CAJA X  80 UND)",
   "fecha": "17/12/2026",
