@@ -56,6 +56,17 @@
 },
 {
   "fechacab": "16/12/2026",
+  "serie": "FAC",
+  "numero": "E001-88",
+  "nombre": "CORPORACION REYCHI S.A.C.",
+  "moneda": "PEN",
+  "totguia": "10540",
+  "tipc": "3.43",
+  "hora": "12:15",
+  "docu": ""
+},
+{
+  "fechacab": "16/12/2026",
   "serie": "COT",
   "numero": "CG000858",
   "nombre": "CENTER GLASS E.I.R.L",
