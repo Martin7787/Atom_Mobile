@@ -108173,6 +108173,19 @@
   "bloquear": "false"
 },
 {
+  "nombre": "RUTH MERY PAGAN",
+  "ruc": "70877201",
+  "direccion": "LIMA",
+  "tipo": "0",
+  "fecha": "17/12/2026",
+  "telefono": "",
+  "email": "",
+  "trato": "",
+  "obs": "",
+  "via": "",
+  "bloquear": "false"
+},
+{
   "nombre": "JHANELLY MILAGROS BERROSPI RODRIGUEZ",
   "ruc": "70884477",
   "direccion": "CARHUAZ-ANCASH",
@@ -111753,6 +111766,19 @@
   "direccion": "LIMA",
   "tipo": "0",
   "fecha": "16/02/2026",
+  "telefono": "",
+  "email": "",
+  "trato": "",
+  "obs": "",
+  "via": "",
+  "bloquear": "false"
+},
+{
+  "nombre": "MARIANELLA MONJA",
+  "ruc": "73450845",
+  "direccion": "LIMA",
+  "tipo": "0",
+  "fecha": "17/12/2026",
   "telefono": "",
   "email": "",
   "trato": "",
