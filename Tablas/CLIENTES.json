@@ -66339,6 +66339,19 @@
   "bloquear": "false"
 },
 {
+  "nombre": "CORPORACION REYCHI S.A.C.",
+  "ruc": "20611734001",
+  "direccion": "\r\n",
+  "tipo": "2",
+  "fecha": "17/12/2026",
+  "telefono": "",
+  "email": "",
+  "trato": "",
+  "obs": "",
+  "via": "",
+  "bloquear": "false"
+},
+{
   "nombre": "INVERSIONES LEYNOR SAC",
   "ruc": "20611741821",
   "direccion": "JR. BOLOGNESI PRIMER PISO BELLAVISTA SAN MARTIN",
