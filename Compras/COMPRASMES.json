@@ -1,5 +1,16 @@
 [
 {
+  "fechacab": "16/12/2026",
+  "serie": "COT",
+  "numero": "MOQ000767",
+  "nombre": "MOQUEQUE",
+  "moneda": "PEN",
+  "totguia": "426",
+  "tipc": "3.43",
+  "hora": "10:39",
+  "docu": "USER: MARTIN"
+},
+{
   "fechacab": "15/12/2026",
   "serie": "COT",
   "numero": "RJ00775",
@@ -1383,17 +1394,6 @@
   "totguia": "90",
   "tipc": "3.43",
   "hora": "11:02",
-  "docu": "USER: MARTIN"
-},
-{
-  "fechacab": "16/11/2026",
-  "serie": "FAC",
-  "numero": "F063-00083165",
-  "nombre": "UNION YCHICAWA S.A",
-  "moneda": "USD",
-  "totguia": "651.24",
-  "tipc": "3.43",
-  "hora": "20:00",
   "docu": "USER: MARTIN"
 },
 ]
