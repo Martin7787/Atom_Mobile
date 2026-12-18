@@ -67348,7 +67348,7 @@
   "stock": "STOCK = 0 CAJ  0 SET  0 UNI",
   "cant": "0",
   "preciosol": "782",
-  "precio": "230",
+  "precio": "227.99",
   "preciount": "0.0000",
   "costosol": "777",
   "costodol": "210",
@@ -67359,7 +67359,7 @@
   "linea": "SARTENES",
   "cdesc": "0",
   "pdesc": "0",
-  "vneg": "False",
+  "vneg": "True",
   "via": "",
   "bloquear": "false"
 },
