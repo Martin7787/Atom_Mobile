@@ -1,6 +1,19 @@
 [
 {
   "serie": "T001",
+  "numero": "00000352",
+  "nombre": "YUDDY PRUDENCIO SATURNO DE CALDERON",
+  "moneda": "PEN",
+  "totguia": "130",
+  "tipc": "3.43",
+  "fecha": "18/12/2026",
+  "hora": "16:03",
+  "docu": "T001-00025456",
+  "via": "USER: SOFI",
+  "bloquear": ""
+},
+{
+  "serie": "T001",
   "numero": "00000351",
   "nombre": "MANUEL",
   "moneda": "PEN",
@@ -373,19 +386,6 @@
   "fecha": "06/10/2026",
   "hora": "13:48",
   "docu": "T001-00023363",
-  "via": "USER: SOFI",
-  "bloquear": ""
-},
-{
-  "serie": "T001",
-  "numero": "00000322",
-  "nombre": "CLIENTES VARIOS",
-  "moneda": "PEN",
-  "totguia": "81",
-  "tipc": "3.43",
-  "fecha": "30/09/2026",
-  "hora": "17:58",
-  "docu": "T001-00023899",
   "via": "USER: SOFI",
   "bloquear": ""
 },
