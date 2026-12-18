@@ -56,6 +56,17 @@
 },
 {
   "fechacab": "16/12/2026",
+  "serie": "COT",
+  "numero": "GP000557",
+  "nombre": "GLORIA PALOMINO",
+  "moneda": "PEN",
+  "totguia": "810",
+  "tipc": "3.43",
+  "hora": "10:51",
+  "docu": "USER: MARTIN"
+},
+{
+  "fechacab": "16/12/2026",
   "serie": "FAC",
   "numero": "E001-88",
   "nombre": "CORPORACION REYCHI S.A.C.",
@@ -1449,17 +1460,6 @@
   "totguia": "150",
   "tipc": "3.43",
   "hora": "11:01",
-  "docu": "USER: MARTIN"
-},
-{
-  "fechacab": "17/11/2026",
-  "serie": "COT",
-  "numero": "GP000218",
-  "nombre": "GLORIA PALOMINO",
-  "moneda": "PEN",
-  "totguia": "90",
-  "tipc": "3.43",
-  "hora": "11:02",
   "docu": "USER: MARTIN"
 },
 ]
