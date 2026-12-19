@@ -2,6 +2,17 @@
 {
   "fechacab": "18/12/2026",
   "serie": "COT",
+  "numero": "YH0003490",
+  "nombre": "YOHON MEZA",
+  "moneda": "PEN",
+  "totguia": "240",
+  "tipc": "3.43",
+  "hora": "10:56",
+  "docu": ""
+},
+{
+  "fechacab": "18/12/2026",
+  "serie": "COT",
   "numero": "RT0004658",
   "nombre": "ROBERT TURPO",
   "moneda": "PEN",
