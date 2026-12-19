@@ -79,6 +79,17 @@
 {
   "fechacab": "16/12/2026",
   "serie": "COT",
+  "numero": "NS004-0005082",
+  "nombre": "DISTRIBUIDORA MORELLA",
+  "moneda": "USD",
+  "totguia": "835.2",
+  "tipc": "3.43",
+  "hora": "10:18",
+  "docu": "USER: MARTIN"
+},
+{
+  "fechacab": "16/12/2026",
+  "serie": "COT",
   "numero": "MOQ000768",
   "nombre": "MOQUEQUE",
   "moneda": "PEN",
@@ -1482,28 +1493,6 @@
   "totguia": "180",
   "tipc": "3.43",
   "hora": "10:54",
-  "docu": "USER: MARTIN"
-},
-{
-  "fechacab": "18/11/2026",
-  "serie": "COT",
-  "numero": "RJ01322",
-  "nombre": "ROSA JARRO",
-  "moneda": "PEN",
-  "totguia": "230",
-  "tipc": "3.43",
-  "hora": "11:02",
-  "docu": "USER: MARTIN"
-},
-{
-  "fechacab": "18/11/2026",
-  "serie": "COT",
-  "numero": "GP000220",
-  "nombre": "GLORIA PALOMINO",
-  "moneda": "PEN",
-  "totguia": "150",
-  "tipc": "3.43",
-  "hora": "11:01",
   "docu": "USER: MARTIN"
 },
 ]
