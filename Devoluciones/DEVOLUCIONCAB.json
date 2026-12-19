@@ -1,6 +1,19 @@
 [
 {
   "serie": "T001",
+  "numero": "00000353",
+  "nombre": "NELIDA BARBOZA SANTIAGO",
+  "moneda": "PEN",
+  "totguia": "9.58",
+  "tipc": "3.43",
+  "fecha": "19/12/2026",
+  "hora": "17:22",
+  "docu": "T001-00025510",
+  "via": "USER: SOFI",
+  "bloquear": ""
+},
+{
+  "serie": "T001",
   "numero": "00000352",
   "nombre": "YUDDY PRUDENCIO SATURNO DE CALDERON",
   "moneda": "PEN",
@@ -373,19 +386,6 @@
   "fecha": "06/10/2026",
   "hora": "18:59",
   "docu": "T001-00023986",
-  "via": "USER: SOFI",
-  "bloquear": ""
-},
-{
-  "serie": "T001",
-  "numero": "00000323",
-  "nombre": "JAIME PEREZ TOLENTINO",
-  "moneda": "PEN",
-  "totguia": "160",
-  "tipc": "3.43",
-  "fecha": "06/10/2026",
-  "hora": "13:48",
-  "docu": "T001-00023363",
   "via": "USER: SOFI",
   "bloquear": ""
 },
