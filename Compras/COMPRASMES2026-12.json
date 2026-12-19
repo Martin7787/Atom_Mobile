@@ -13,6 +13,17 @@
 {
   "fechacab": "17/12/2026",
   "serie": "COT",
+  "numero": "NS005-0000062",
+  "nombre": "DISTRIBUIDORA MORELLA",
+  "moneda": "USD",
+  "totguia": "927",
+  "tipc": "3.43",
+  "hora": "10:24",
+  "docu": ""
+},
+{
+  "fechacab": "17/12/2026",
+  "serie": "COT",
   "numero": "HM17122026",
   "nombre": "HOUSEMART PERU SAC",
   "moneda": "PEN",
