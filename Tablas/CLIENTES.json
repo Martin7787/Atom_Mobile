@@ -5876,6 +5876,19 @@
   "bloquear": "false"
 },
 {
+  "nombre": "GABRIELA",
+  "ruc": "07948798",
+  "direccion": "LIMA",
+  "tipo": "0",
+  "fecha": "19/12/2026",
+  "telefono": "",
+  "email": "",
+  "trato": "",
+  "obs": "",
+  "via": "",
+  "bloquear": "false"
+},
+{
   "nombre": "PATRICIA RODRIGUEZ",
   "ruc": "07971849",
   "direccion": "LIMA",
