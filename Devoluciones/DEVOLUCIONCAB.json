@@ -1,6 +1,19 @@
 [
 {
   "serie": "T001",
+  "numero": "00000355",
+  "nombre": "CASA & OFERTAS EIRL",
+  "moneda": "PEN",
+  "totguia": "365",
+  "tipc": "3.43",
+  "fecha": "19/12/2026",
+  "hora": "19:01",
+  "docu": "T001-00025198",
+  "via": "USER: SOFI",
+  "bloquear": ""
+},
+{
+  "serie": "T001",
   "numero": "00000354",
   "nombre": "CASA & OFERTAS EIRL",
   "moneda": "PEN",
@@ -373,19 +386,6 @@
   "fecha": "09/10/2026",
   "hora": "15:50",
   "docu": "T001-00023995",
-  "via": "USER: SOFI",
-  "bloquear": ""
-},
-{
-  "serie": "T001",
-  "numero": "00000325",
-  "nombre": "BRYAN ROSALES",
-  "moneda": "PEN",
-  "totguia": "31.5",
-  "tipc": "3.43",
-  "fecha": "06/10/2026",
-  "hora": "19:28",
-  "docu": "T001-00024002",
   "via": "USER: SOFI",
   "bloquear": ""
 },
