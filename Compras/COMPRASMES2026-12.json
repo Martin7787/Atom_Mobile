@@ -233,6 +233,17 @@
 {
   "fechacab": "16/12/2026",
   "serie": "COT",
+  "numero": "MOQ000766",
+  "nombre": "MOQUEQUE",
+  "moneda": "PEN",
+  "totguia": "384",
+  "tipc": "3.43",
+  "hora": "15:52",
+  "docu": ""
+},
+{
+  "fechacab": "16/12/2026",
+  "serie": "COT",
   "numero": "GP000557",
   "nombre": "GLORIA PALOMINO",
   "moneda": "PEN",
