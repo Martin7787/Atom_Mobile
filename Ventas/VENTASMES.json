@@ -12885,4 +12885,38 @@
   "bloquear": "",
   "user": "LIZETH"
 },
+{
+  "fechacab": "21/12/2026",
+  "fecha": "Dic. 21",
+  "serie": "T001",
+  "numero": "00025529",
+  "nombre": "PASCUAL LAZARO CHERO",
+  "moneda": "PEN",
+  "totguia": "273",
+  "acuenta": "273",
+  "saldo": "0.0000",
+  "tipc": "3.43",
+  "estado": "CONTADO",
+  "hora": "10:11",
+  "docu": "USER: LIZETH",
+  "bloquear": "",
+  "user": "LIZETH"
+},
+{
+  "fechacab": "21/12/2026",
+  "fecha": "Dic. 21",
+  "serie": "T001",
+  "numero": "00025528",
+  "nombre": "MARTIN CASTILLO PIZARRO",
+  "moneda": "PEN",
+  "totguia": "108",
+  "acuenta": "108",
+  "saldo": "0.0000",
+  "tipc": "3.43",
+  "estado": "CONTADO",
+  "hora": "10:11",
+  "docu": "USER: EDITH",
+  "bloquear": "",
+  "user": "EDITH"
+},
 ]
