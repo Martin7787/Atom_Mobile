@@ -47240,7 +47240,7 @@
   "stock": "STOCK = 0 CAJ  0 DOC  0 UNI",
   "cant": "0",
   "preciosol": "102",
-  "precio": "27.5676",
+  "precio": "29.74",
   "preciount": "0.0000",
   "costosol": "77.04",
   "costodol": "22.66",
@@ -47251,7 +47251,7 @@
   "linea": "VIDRIO",
   "cdesc": "0",
   "pdesc": "0",
-  "vneg": "False",
+  "vneg": "True",
   "via": "",
   "bloquear": "false"
 },
