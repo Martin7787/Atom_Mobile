@@ -1,6 +1,19 @@
 [
 {
   "serie": "T001",
+  "numero": "00000356",
+  "nombre": "KITCHEN UNIVERSAL E.I.R.L.",
+  "moneda": "PEN",
+  "totguia": "15",
+  "tipc": "3.43",
+  "fecha": "21/12/2026",
+  "hora": "15:16",
+  "docu": "T001-00025554",
+  "via": "USER: SOFI",
+  "bloquear": ""
+},
+{
+  "serie": "T001",
   "numero": "00000355",
   "nombre": "CASA & OFERTAS EIRL",
   "moneda": "PEN",
@@ -373,19 +386,6 @@
   "fecha": "14/10/2026",
   "hora": "19:48",
   "docu": "T001-00024116",
-  "via": "USER: SOFI",
-  "bloquear": ""
-},
-{
-  "serie": "T001",
-  "numero": "00000326",
-  "nombre": "COMERCIAL FRA EIRL",
-  "moneda": "PEN",
-  "totguia": "370",
-  "tipc": "3.43",
-  "fecha": "09/10/2026",
-  "hora": "15:50",
-  "docu": "T001-00023995",
   "via": "USER: SOFI",
   "bloquear": ""
 },
