@@ -35,6 +35,17 @@
 {
   "fechacab": "18/12/2026",
   "serie": "COT",
+  "numero": "RJ01642",
+  "nombre": "ROSA JARRO",
+  "moneda": "PEN",
+  "totguia": "0.0000",
+  "tipc": "3.43",
+  "hora": "15:53",
+  "docu": "USER: MARTIN"
+},
+{
+  "fechacab": "18/12/2026",
+  "serie": "COT",
   "numero": "RJ01638",
   "nombre": "ROSA JARRO",
   "moneda": "PEN",
