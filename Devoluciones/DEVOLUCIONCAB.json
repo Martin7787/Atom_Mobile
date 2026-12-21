@@ -1,6 +1,19 @@
 [
 {
   "serie": "T001",
+  "numero": "00000357",
+  "nombre": "SHENA LIZ VILLAR RUEDA",
+  "moneda": "PEN",
+  "totguia": "95",
+  "tipc": "3.43",
+  "fecha": "21/12/2026",
+  "hora": "15:27",
+  "docu": "T001-00025522",
+  "via": "USER: EDITH",
+  "bloquear": ""
+},
+{
+  "serie": "T001",
   "numero": "00000356",
   "nombre": "KITCHEN UNIVERSAL E.I.R.L.",
   "moneda": "PEN",
@@ -373,19 +386,6 @@
   "fecha": "15/10/2026",
   "hora": "15:38",
   "docu": "T001-00024124",
-  "via": "USER: SOFI",
-  "bloquear": ""
-},
-{
-  "serie": "T001",
-  "numero": "00000327",
-  "nombre": "JEAN HERNAN SANDOVAL ALVAREZ",
-  "moneda": "PEN",
-  "totguia": "55.04",
-  "tipc": "3.43",
-  "fecha": "14/10/2026",
-  "hora": "19:48",
-  "docu": "T001-00024116",
   "via": "USER: SOFI",
   "bloquear": ""
 },
