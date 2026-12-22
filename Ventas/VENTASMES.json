@@ -13191,4 +13191,21 @@
   "bloquear": "",
   "user": "EDITH"
 },
+{
+  "fechacab": "22/12/2026",
+  "fecha": "Dic. 22",
+  "serie": "T001",
+  "numero": "00025569",
+  "nombre": "FERRETERIA SANCHEZ E.I.R.L",
+  "moneda": "PEN",
+  "totguia": "1681",
+  "acuenta": "1681",
+  "saldo": "0.0000",
+  "tipc": "3.43",
+  "estado": "CONTADO",
+  "hora": "10:06",
+  "docu": "USER: LIZETH",
+  "bloquear": "",
+  "user": "LIZETH"
+},
 ]
