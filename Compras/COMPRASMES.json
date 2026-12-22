@@ -1,5 +1,27 @@
 [
 {
+  "fechacab": "21/12/2026",
+  "serie": "COT",
+  "numero": "GP000620",
+  "nombre": "GLORIA PALOMINO",
+  "moneda": "PEN",
+  "totguia": "180",
+  "tipc": "3.43",
+  "hora": "11:03",
+  "docu": "USER: MARTIN"
+},
+{
+  "fechacab": "19/12/2026",
+  "serie": "COT",
+  "numero": "MOQ000771",
+  "nombre": "MOQUEQUE",
+  "moneda": "PEN",
+  "totguia": "170",
+  "tipc": "3.43",
+  "hora": "11:04",
+  "docu": "USER: MARTIN"
+},
+{
   "fechacab": "19/12/2026",
   "serie": "COT",
   "numero": "MOQ000770",
