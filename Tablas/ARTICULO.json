@@ -19764,7 +19764,7 @@
   "preciosol": "120",
   "precio": "34.99",
   "preciount": "0.0000",
-  "costosol": "100.46",
+  "costosol": "101.05",
   "costodol": "29.46",
   "undmy": "24",
   "undmn": "1",
@@ -19773,8 +19773,8 @@
   "linea": "LOZAS",
   "cdesc": "0",
   "pdesc": "0",
-  "vneg": "False",
-  "via": "",
+  "vneg": "True",
+  "via": "-",
   "bloquear": "false"
 },
 {
