@@ -1,6 +1,19 @@
 [
 {
   "serie": "T001",
+  "numero": "00000358",
+  "nombre": "CLIENTES VARIOS",
+  "moneda": "PEN",
+  "totguia": "10",
+  "tipc": "3.43",
+  "fecha": "22/12/2026",
+  "hora": "17:19",
+  "docu": "T001-00025526",
+  "via": "USER: SOFI",
+  "bloquear": ""
+},
+{
+  "serie": "T001",
   "numero": "00000357",
   "nombre": "SHENA LIZ VILLAR RUEDA",
   "moneda": "PEN",
@@ -373,19 +386,6 @@
   "fecha": "19/10/2026",
   "hora": "15:35",
   "docu": "T001-00024145",
-  "via": "USER: SOFI",
-  "bloquear": ""
-},
-{
-  "serie": "T001",
-  "numero": "00000328",
-  "nombre": "PAOLA NORMA DIAZ QUINECHE",
-  "moneda": "PEN",
-  "totguia": "54",
-  "tipc": "3.43",
-  "fecha": "15/10/2026",
-  "hora": "15:38",
-  "docu": "T001-00024124",
   "via": "USER: SOFI",
   "bloquear": ""
 },
