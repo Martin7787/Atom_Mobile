@@ -125,8 +125,13 @@
   "fechacab": "Dic. 21"
 },
 {
-  "dia": "Hoy",
+  "dia": "Mar.",
   "fecha": "22/12/2026",
   "fechacab": "Dic. 22"
+},
+{
+  "dia": "Hoy",
+  "fecha": "23/12/2026",
+  "fechacab": "Dic. 23"
 },
 ]

@@ -13735,4 +13735,21 @@
   "bloquear": "",
   "user": "LIZETH"
 },
+{
+  "fechacab": "23/12/2026",
+  "fecha": "Dic. 23",
+  "serie": "T001",
+  "numero": "00025601",
+  "nombre": "HUBER LOPEZ",
+  "moneda": "PEN",
+  "totguia": "125",
+  "acuenta": "125",
+  "saldo": "0.0000",
+  "tipc": "3.43",
+  "estado": "CONTADO",
+  "hora": "10:28",
+  "docu": "USER: EDITH",
+  "bloquear": "",
+  "user": "EDITH"
+},
 ]
