@@ -1,5 +1,16 @@
 [
 {
+  "fechacab": "22/12/2026",
+  "serie": "COT",
+  "numero": "MOQ000772",
+  "nombre": "MOQUEQUE",
+  "moneda": "PEN",
+  "totguia": "90",
+  "tipc": "3.43",
+  "hora": "11:14",
+  "docu": ""
+},
+{
   "fechacab": "21/12/2026",
   "serie": "COT",
   "numero": "GP000620",
