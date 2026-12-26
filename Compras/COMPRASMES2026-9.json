@@ -343,6 +343,17 @@
 {
   "fechacab": "15/09/2026",
   "serie": "COT",
+  "numero": "MOQ000718",
+  "nombre": "MOQUEQUE",
+  "moneda": "PEN",
+  "totguia": "1500",
+  "tipc": "3.43",
+  "hora": "11:34",
+  "docu": ""
+},
+{
+  "fechacab": "15/09/2026",
+  "serie": "COT",
   "numero": "MOQ000717",
   "nombre": "MOQUEQUE",
   "moneda": "PEN",
