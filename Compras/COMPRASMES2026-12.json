@@ -1,5 +1,16 @@
 [
 {
+  "fechacab": "23/12/2026",
+  "serie": "COT",
+  "numero": "017531",
+  "nombre": "YOVIS IMPORT",
+  "moneda": "PEN",
+  "totguia": "1650",
+  "tipc": "3.48",
+  "hora": "18:05",
+  "docu": ""
+},
+{
   "fechacab": "22/12/2026",
   "serie": "COT",
   "numero": "RJ01703",
