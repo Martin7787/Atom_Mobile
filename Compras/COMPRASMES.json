@@ -35,6 +35,17 @@
 {
   "fechacab": "22/12/2026",
   "serie": "COT",
+  "numero": "GP000634",
+  "nombre": "GLORIA PALOMINO",
+  "moneda": "PEN",
+  "totguia": "150",
+  "tipc": "3.43",
+  "hora": "11:35",
+  "docu": "USER: MARTIN"
+},
+{
+  "fechacab": "22/12/2026",
+  "serie": "COT",
   "numero": "CG221226",
   "nombre": "CENTER GLASS E.I.R.L",
   "moneda": "PEN",
