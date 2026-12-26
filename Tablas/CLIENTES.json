@@ -45240,6 +45240,19 @@
   "bloquear": "false"
 },
 {
+  "nombre": "BERTHA ROJAS DELZO",
+  "ruc": "16123703",
+  "direccion": "LIMA",
+  "tipo": "0",
+  "fecha": "26/12/2026",
+  "telefono": "",
+  "email": "",
+  "trato": "",
+  "obs": "",
+  "via": "",
+  "bloquear": "false"
+},
+{
   "nombre": "AIDE HUARINGA",
   "ruc": "16136297",
   "direccion": "HUAROCHIRI",
