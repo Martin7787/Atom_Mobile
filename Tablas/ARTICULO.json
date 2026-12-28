@@ -1172,7 +1172,7 @@
   "stock": "STOCK = 0 CAJ  0 DOC  0 UNI",
   "cant": "0",
   "preciosol": "70",
-  "precio": "18.9189",
+  "precio": "20.41",
   "preciount": "0.0000",
   "costosol": "52.96",
   "costodol": "15.44",
@@ -1183,7 +1183,7 @@
   "linea": "YCHI",
   "cdesc": "0",
   "pdesc": "0",
-  "vneg": "False",
+  "vneg": "True",
   "via": "",
   "bloquear": "false"
 },
