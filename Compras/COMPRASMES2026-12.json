@@ -1,5 +1,49 @@
 [
 {
+  "fechacab": "28/12/2026",
+  "serie": "COT",
+  "numero": "MOQ000774",
+  "nombre": "MOQUEQUE",
+  "moneda": "PEN",
+  "totguia": "190",
+  "tipc": "3.43",
+  "hora": "10:18",
+  "docu": ""
+},
+{
+  "fechacab": "28/12/2026",
+  "serie": "COT",
+  "numero": "047997",
+  "nombre": "BLOPAK",
+  "moneda": "PEN",
+  "totguia": "9520",
+  "tipc": "3.48",
+  "hora": "19:53",
+  "docu": ""
+},
+{
+  "fechacab": "28/12/2026",
+  "serie": "COT",
+  "numero": "001627",
+  "nombre": "SUSU",
+  "moneda": "PEN",
+  "totguia": "1680",
+  "tipc": "3.49",
+  "hora": "16:29",
+  "docu": ""
+},
+{
+  "fechacab": "28/12/2026",
+  "serie": "COT",
+  "numero": "0003860",
+  "nombre": "FINEZZA DAZA COMPANY S.A.C.",
+  "moneda": "USD",
+  "totguia": "1460",
+  "tipc": "3.492",
+  "hora": "20:17",
+  "docu": ""
+},
+{
   "fechacab": "23/12/2026",
   "serie": "COT",
   "numero": "017531",
@@ -41,6 +85,17 @@
   "totguia": "150",
   "tipc": "3.43",
   "hora": "11:35",
+  "docu": ""
+},
+{
+  "fechacab": "22/12/2026",
+  "serie": "COT",
+  "numero": "DIA26003593",
+  "nombre": "INVERSIONES DIAMANTE PERU S.A.C.",
+  "moneda": "USD",
+  "totguia": "1400",
+  "tipc": "3.48",
+  "hora": "16:32",
   "docu": ""
 },
 {
