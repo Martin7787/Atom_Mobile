@@ -21964,7 +21964,7 @@
   "preciosol": "350",
   "precio": "102.04",
   "preciount": "0.0000",
-  "costosol": "238",
+  "costosol": "234.58",
   "costodol": "68.39",
   "undmy": "2",
   "undmn": "1",
@@ -21973,8 +21973,8 @@
   "linea": "VENTILADOR",
   "cdesc": "0",
   "pdesc": "0",
-  "vneg": "False",
-  "via": "",
+  "vneg": "True",
+  "via": "-",
   "bloquear": "false"
 },
 {
