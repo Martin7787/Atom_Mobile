@@ -2,6 +2,17 @@
 {
   "fechacab": "28/12/2026",
   "serie": "COT",
+  "numero": "MOQ000775",
+  "nombre": "MOQUEQUE",
+  "moneda": "PEN",
+  "totguia": "192",
+  "tipc": "3.43",
+  "hora": "10:19",
+  "docu": "USER: MARTIN"
+},
+{
+  "fechacab": "28/12/2026",
+  "serie": "COT",
   "numero": "MOQ000774",
   "nombre": "MOQUEQUE",
   "moneda": "PEN",
