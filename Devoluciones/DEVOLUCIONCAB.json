@@ -1,6 +1,19 @@
 [
 {
   "serie": "T001",
+  "numero": "00000359",
+  "nombre": "PROVEDURIA GLADIS ALIMENTOS Y SERVICIOS SAC",
+  "moneda": "PEN",
+  "totguia": "1750",
+  "tipc": "3.43",
+  "fecha": "29/12/2026",
+  "hora": "12:50",
+  "docu": "T001-00025731",
+  "via": "USER: SOFI",
+  "bloquear": ""
+},
+{
+  "serie": "T001",
   "numero": "00000358",
   "nombre": "CLIENTES VARIOS",
   "moneda": "PEN",
@@ -373,19 +386,6 @@
   "fecha": "23/10/2026",
   "hora": "16:46",
   "docu": "T001-00024253",
-  "via": "USER: SOFI",
-  "bloquear": ""
-},
-{
-  "serie": "T001",
-  "numero": "00000329",
-  "nombre": "NOVEDADES VICKY S.R.L",
-  "moneda": "PEN",
-  "totguia": "140",
-  "tipc": "3.43",
-  "fecha": "19/10/2026",
-  "hora": "15:35",
-  "docu": "T001-00024145",
   "via": "USER: SOFI",
   "bloquear": ""
 },
