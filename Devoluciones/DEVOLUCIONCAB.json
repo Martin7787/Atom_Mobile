@@ -1,6 +1,19 @@
 [
 {
   "serie": "T001",
+  "numero": "00000360",
+  "nombre": "PROVEDURIA GLADIS ALIMENTOS Y SERVICIOS SAC",
+  "moneda": "PEN",
+  "totguia": "1750",
+  "tipc": "3.43",
+  "fecha": "29/12/2026",
+  "hora": "15:34",
+  "docu": "T001-00025731",
+  "via": "USER: SOFI",
+  "bloquear": ""
+},
+{
+  "serie": "T001",
   "numero": "00000359",
   "nombre": "PROVEDURIA GLADIS ALIMENTOS Y SERVICIOS SAC",
   "moneda": "PEN",
@@ -373,19 +386,6 @@
   "fecha": "27/10/2026",
   "hora": "13:30",
   "docu": "T001-00024315",
-  "via": "USER: SOFI",
-  "bloquear": ""
-},
-{
-  "serie": "T001",
-  "numero": "00000330",
-  "nombre": "JALLURANA ALARCON ROBERTO",
-  "moneda": "PEN",
-  "totguia": "270",
-  "tipc": "3.43",
-  "fecha": "23/10/2026",
-  "hora": "16:46",
-  "docu": "T001-00024253",
   "via": "USER: SOFI",
   "bloquear": ""
 },
