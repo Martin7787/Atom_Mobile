@@ -101907,6 +101907,19 @@
   "bloquear": "false"
 },
 {
+  "nombre": "ROGER QUISP CUBA",
+  "ruc": "47187174",
+  "direccion": "ICA",
+  "tipo": "0",
+  "fecha": "29/12/2026",
+  "telefono": "",
+  "email": "",
+  "trato": "",
+  "obs": "",
+  "via": "",
+  "bloquear": "false"
+},
+{
   "nombre": "JOAQUIN GABRIEL LADY LIZ",
   "ruc": "47197498",
   "direccion": "LIMA - SAN JUAN DE LURIGANCHO",
@@ -116849,6 +116862,19 @@
   "direccion": "SAN JUAN DE MIRAFLORES",
   "tipo": "0",
   "fecha": "15/07/2025",
+  "telefono": "",
+  "email": "",
+  "trato": "",
+  "obs": "",
+  "via": "",
+  "bloquear": "false"
+},
+{
+  "nombre": "RUDY KLISHMANN MAMANI CALLASACA",
+  "ruc": "76749673",
+  "direccion": "LIMA",
+  "tipo": "0",
+  "fecha": "29/12/2026",
   "telefono": "",
   "email": "",
   "trato": "",
