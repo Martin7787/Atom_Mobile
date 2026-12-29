@@ -35,6 +35,17 @@
 {
   "fechacab": "28/12/2026",
   "serie": "COT",
+  "numero": "281226",
+  "nombre": "CLIENTES VARIOS",
+  "moneda": "PEN",
+  "totguia": "160",
+  "tipc": "3.43",
+  "hora": "10:20",
+  "docu": ""
+},
+{
+  "fechacab": "28/12/2026",
+  "serie": "COT",
   "numero": "047997",
   "nombre": "BLOPAK",
   "moneda": "PEN",
