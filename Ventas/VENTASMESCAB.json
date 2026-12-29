@@ -1,10 +1,5 @@
 [
 {
-  "dia": "Sáb.",
-  "fecha": "28/11/2026",
-  "fechacab": "Nov. 28"
-},
-{
   "dia": "Lun.",
   "fecha": "30/11/2026",
   "fechacab": "Nov. 30"
@@ -115,7 +110,7 @@
   "fechacab": "Dic. 26"
 },
 {
-  "dia": "Hoy",
+  "dia": "Lun.",
   "fecha": "28/12/2026",
   "fechacab": "Dic. 28"
 },
