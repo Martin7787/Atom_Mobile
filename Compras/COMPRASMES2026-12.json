@@ -145,6 +145,17 @@
 {
   "fechacab": "23/12/2026",
   "serie": "COT",
+  "numero": "NP321556",
+  "nombre": "NADIA PARIONA",
+  "moneda": "USD",
+  "totguia": "40",
+  "tipc": "3.43",
+  "hora": "10:26",
+  "docu": ""
+},
+{
+  "fechacab": "23/12/2026",
+  "serie": "COT",
   "numero": "017531",
   "nombre": "YOVIS IMPORT",
   "moneda": "PEN",
